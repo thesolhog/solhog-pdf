@@ -6,11 +6,15 @@
 
 **A Windows-first desktop PDF editor by SOLHOG LLC.** Open and work with PDFs on your own computer. No account or document upload is part of the editor.
 
+## Download the Windows test build
+
+**[Download Stayput PDF for Windows x64 (ZIP)](https://github.com/thesolhog/stayput-pdf/releases/download/v0.1.0-rc.1/Stayput-PDF-x64-unsigned.zip)**
+
 ## In development
 
 The current prototype opens ordinary local PDFs, lets you rotate individual pages, and saves a copy without replacing the original. Stayput is not a full Acrobat replacement today. Some PDFs, including protected or interactive documents, are outside the current prototype’s scope.
 
-This is the official project repository. The source release and first free Windows x64 portable download are being prepared. **No public binary release is available yet.** When available, official builds and checksums will appear in [GitHub Releases](https://github.com/thesolhog/stayput-pdf/releases).
+The source release is being prepared. This unsigned Windows x64 prerelease is for testing only; it has not been validated on Windows. Extract the entire ZIP, run `Stayput PDF.exe` without elevation, and use non-sensitive test PDFs. See the [prerelease notes and checksum](https://github.com/thesolhog/stayput-pdf/releases/tag/v0.1.0-rc.1).
 
 ## Use and licensing
 
