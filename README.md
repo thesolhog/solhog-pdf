@@ -8,13 +8,13 @@
 
 ## Download the Windows test build
 
-**[Download Stayput PDF for Windows x64 (ZIP)](https://github.com/thesolhog/stayput-pdf/releases/download/v0.1.0-rc.2/Stayput-PDF-0.1.0-rc.2-x64-unsigned.zip)**
+**[Download Stayput PDF for Windows x64 (ZIP)](https://github.com/thesolhog/stayput-pdf/releases/download/v0.1.0-rc.10/Stayput-PDF-0.1.0-rc.10-x64-unsigned.zip)**
 
 ## In development
 
 The current prototype opens ordinary local PDFs, lets you rotate individual pages, and saves a copy without replacing the original. Stayput is not a full Acrobat replacement today. Some PDFs, including protected or interactive documents, are outside the current prototype’s scope.
 
-This is the official download repository for proprietary Stayput PDF by SOLHOG LLC. First-party source code is not published here. This unsigned Windows x64 prerelease is for testing only; it has not been validated on Windows. Extract the entire ZIP, run `Stayput PDF.exe` without elevation, and use non-sensitive test PDFs. See the [prerelease notes and checksum](https://github.com/thesolhog/stayput-pdf/releases/tag/v0.1.0-rc.2).
+This is the official download repository for proprietary Stayput PDF by SOLHOG LLC. First-party source code is not published here. This unsigned Windows x64 prerelease is for testing only; it has not been validated on Windows. Extract the entire ZIP, run `Stayput PDF.exe` without elevation, and use non-sensitive test PDFs. See the [prerelease notes and checksum](https://github.com/thesolhog/stayput-pdf/releases/tag/v0.1.0-rc.10).
 
 ## Use and licensing
 
