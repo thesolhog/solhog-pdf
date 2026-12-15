@@ -14,10 +14,10 @@
 
 The current prototype opens ordinary local PDFs, lets you rotate individual pages, and saves a copy without replacing the original. Stayput is not a full Acrobat replacement today. Some PDFs, including protected or interactive documents, are outside the current prototype’s scope.
 
-The source release is being prepared. This unsigned Windows x64 prerelease is for testing only; it has not been validated on Windows. Extract the entire ZIP, run `Stayput PDF.exe` without elevation, and use non-sensitive test PDFs. See the [prerelease notes and checksum](https://github.com/thesolhog/stayput-pdf/releases/tag/v0.1.0-rc.1).
+This is the official download repository for proprietary Stayput PDF by SOLHOG LLC. First-party source code is not published here. This unsigned Windows x64 prerelease is for testing only; it has not been validated on Windows. Extract the entire ZIP, run `Stayput PDF.exe` without elevation, and use non-sensitive test PDFs. See the [prerelease notes and checksum](https://github.com/thesolhog/stayput-pdf/releases/tag/v0.1.0-rc.1).
 
 ## Use and licensing
 
-No warranty or guarantee of fitness, compatibility, or security is offered. Software releases will be provided **as is**, subject to the terms of the accompanying license and applicable law. Keep a backup of important documents. Code licensing and applicable third-party notices will accompany the source release. SOLHOG names and logos are not granted for reuse by this notice.
+No warranty or guarantee of fitness, compatibility, or security is offered. Software releases will be provided **as is**, subject to the terms of the accompanying license and applicable law. Keep a backup of important documents. This repository does not grant an open-source license for Stayput itself. Third-party components retain their own licenses and notices. SOLHOG names and logos are not granted for reuse by this notice.
 
 © 2026 SOLHOG LLC.
