@@ -1,5 +1,7 @@
 # Stayput PDF
 
+<img src="brand/stayput-icon.png" alt="Stayput PDF app icon" width="76" />
+
 ![Stayput PDF wordmark](brand/stayput-logo.svg)
 
 **A Windows-first desktop PDF editor by SOLHOG LLC.** Open and work with PDFs on your own computer. No account or document upload is part of the editor.
