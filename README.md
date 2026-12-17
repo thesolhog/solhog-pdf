@@ -6,9 +6,9 @@
 
 ## Download the Windows test build
 
-**[Download SOLHOG PDF for Windows x64 (RC30 ZIP)](https://github.com/thesolhog/solhog-pdf/releases/download/v0.1.0-rc.30/SOLHOG-PDF-0.1.0-rc.30-x64-unsigned.zip)**
+**[Download SOLHOG PDF for Windows x64 (RC31 ZIP)](https://github.com/thesolhog/solhog-pdf/releases/download/v0.1.0-rc.31/SOLHOG-PDF-0.1.0-rc.31-x64-unsigned.zip)**
 
-Close older versions, extract the entire ZIP to a fresh local folder, and run `SOLHOG PDF.exe` without elevation. This is an unsigned prerelease for personal testing, not a production release. The packaged app was tested in Electron on macOS; RC30 has not been validated on native Windows. Use non-sensitive copies and a disposable share for network testing. If an operation fails, open **Details** or **Help → Diagnostics** and review the report before sharing it. See the [release notes and checksum](https://github.com/thesolhog/solhog-pdf/releases/tag/v0.1.0-rc.30).
+Close older versions, extract the entire ZIP to a fresh local folder, and run `SOLHOG PDF.exe` without elevation. This is an unsigned prerelease for personal testing, not a production release. The packaged app was tested in Electron on macOS; RC31 has not been validated on native Windows. Use non-sensitive copies and a disposable share for network testing. If an operation fails, open **Details** or **Help → Diagnostics** and review the report before sharing it. See the [release notes and checksum](https://github.com/thesolhog/solhog-pdf/releases/tag/v0.1.0-rc.31).
 
 ## In development
 
