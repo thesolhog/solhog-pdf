@@ -6,13 +6,13 @@
 
 ## Download the Windows test build
 
-**[Download SOLHOG PDF for Windows x64 (RC26 ZIP)](https://github.com/thesolhog/solhog-pdf/releases/download/v0.1.0-rc.26/Stayput-PDF-0.1.0-rc.26-x64-unsigned.zip)**
+**[Download SOLHOG PDF for Windows x64 (RC29 ZIP)](https://github.com/thesolhog/solhog-pdf/releases/download/v0.1.0-rc.29/SOLHOG-PDF-0.1.0-rc.29-x64-unsigned.zip)**
 
-This archived package still uses the **Stayput PDF** name. Extract the entire ZIP and run `Stayput PDF.exe` without elevation. This is an unsigned prerelease for personal testing, not a production release. The packaged app was tested in Electron on macOS; RC26 has not been validated on native Windows. Use non-sensitive copies and a disposable share for network testing. If an operation fails, open **Details** or **Help → Diagnostics** and review the report before sharing it. See the [release notes and checksum](https://github.com/thesolhog/solhog-pdf/releases/tag/v0.1.0-rc.26).
+Close older versions, extract the entire ZIP to a fresh local folder, and run `SOLHOG PDF.exe` without elevation. This is an unsigned prerelease for personal testing, not a production release. The packaged app was tested in Electron on macOS; RC29 has not been validated on native Windows. Use non-sensitive copies and a disposable share for network testing. If an operation fails, open **Details** or **Help → Diagnostics** and review the report before sharing it. See the [release notes and checksum](https://github.com/thesolhog/solhog-pdf/releases/tag/v0.1.0-rc.29).
 
 ## In development
 
-The public build supports page organization and selected markup features. Some protected or complex PDFs may not open or may be limited to viewing. Network-drive reliability is still being tested.
+The public build supports page organization and selected markup features. Safe View can display some previously refused PDFs for reading. Some PDFs still cannot be opened or edited. Network-drive reliability is still being tested.
 
 ## Use and licensing
 
